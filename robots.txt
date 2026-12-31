@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://faheemch0101-png.github.io/Agent.com/sitemap.xml
